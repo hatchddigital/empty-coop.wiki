@@ -29,7 +29,12 @@ It should always be done in the following format:
 
         /**
          * Media queries
+         * Viewport size should always be in order of widest first
          */
+            @media @largescreen{
+            }
+            @media @standard{
+            }
             @media @tablet{
             }
             @media @mobile{
