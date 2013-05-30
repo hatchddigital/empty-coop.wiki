@@ -6,11 +6,7 @@ It should always be done in the following format:
 
     /**
     *An example component
-    *(Add what the component does here)
-    *
-    *
-    *If the component has a singular name (like "post") subclasses should be prefixed with the whole name.
-    *If it has a multi-word name, subclasses shoudl be prefixed with an abbreviation of that name
+    *What the component is for
     */
 
 
