@@ -2,4 +2,4 @@
 
 ## Code helpers
 
-- [Writing a reusable component](Writing-a-reusable-component)
+- [Writing a reusable component](wiki/Writing-a-reusable-component)
