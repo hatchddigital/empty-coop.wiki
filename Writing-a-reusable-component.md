@@ -5,8 +5,8 @@ When writing a component or a layout view, media queries, browser overrides and 
 It should always be done in the following format:
 
     /**
-    *An example component
-    *What the component is for
+    * An example component
+    * What the component is for
     */
 
 
