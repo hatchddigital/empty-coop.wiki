@@ -5,5 +5,7 @@ how to format styles within the preformatted LESS, rather than how to write CSS.
 
 ## Contents
 
+- [The rules of the roost](wiki/stylerules)
 - [Ordering styles](wiki/ordering-styles)
-- [Writing a reusable component](wiki/Writing-a-reusable-component)
+- [Structuring LESS components](wiki/structuring-less-components)
+- [Using the grid](wiki/grid)
