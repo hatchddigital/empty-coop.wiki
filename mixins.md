@@ -52,4 +52,5 @@ A basic shorthand mixin to set css positioning.
 
 `@include pos($value,$coordinates[optional]);`
 
-
+- $value: 1 argument, a positioning value [relative|absolute|fixed|sticky]
+- $coordinates: 1-4 arguments, with direction followed by unit
