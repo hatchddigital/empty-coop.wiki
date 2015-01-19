@@ -55,9 +55,9 @@ A basic shorthand mixin to set css positioning.
 #### Arguments
 
 ##### $value 
-- Type: string 
-- [relative|absolute|fixed|sticky])
-- $coordinates (space-seperated list, with direction followed by unit. Percentage units must be quoted [r10px 't20%'])
+string, containing valid css position value eg: [relative|absolute|fixed|sticky]
+
+##### $coordinates (space-seperated list, with direction followed by unit. Percentage units must be quoted [r10px 't20%'])
 
 #### Demo
 ````
