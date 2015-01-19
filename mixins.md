@@ -50,6 +50,6 @@ p:after{
 
 A basic shorthand mixin to set css positioning.
 
-`@include pos();`
+`@include pos($value,$coordinates[optional]);`
 
 
