@@ -34,9 +34,11 @@ Make pure CSS triangles. Useful for tooltips etc. Designed to be used with a pre
 
 `@include triangle($direction,$color[optional], $size[optional] );`
 
-- $direction: a list of 1-2 arguments eg: top / top right
-- $color: 1 argument, any format eg: color(black) / #ccc
-- $size: 1 argument, any unit eg: 10px
+#### Arguments
+
+1. $direction: a list of 1-2 arguments eg: top / top right
+2. $color: 1 argument, any format eg: color(black) / #ccc
+3. $size: 1 argument, any unit eg: 10px
 
 #### Demo
 
