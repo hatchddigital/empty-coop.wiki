@@ -26,7 +26,12 @@ Accepts all unit types (%,px,em,rem etc...). Units can be mixed.
 
 Sets an item to be a percentage. Accepts a number from 1 upwards.
 
-`@include dist($item-number);` 
+`@include dist($item-number);`
 
+### CSS triangles
+
+Make pure CSS triangles. Useful for tooltips etc...
+
+`@include triangle($direction,$color[optional], $size[optional] );
 
 
