@@ -32,6 +32,10 @@ Sets an item to be a percentage. Accepts a number from 1 upwards.
 
 Make pure CSS triangles. Useful for tooltips etc...
 
-`@include triangle($direction,$color[optional], $size[optional] );
+`@include triangle($direction,$color[optional], $size[optional] );`
+
+- $direction: a list of 1-2 arguments eg: top / top right
+- $color: 1 argument, any format eg: color(black) / #ccc
+- $size: 1 argument, any unit eg: 10px
 
 
