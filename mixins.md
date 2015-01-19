@@ -54,5 +54,4 @@ A basic shorthand mixin to set css positioning.
 
 #### Arguments
 
-- $value: 1 argument, a positioning value [relative|absolute|fixed|sticky]
-- $coordinates: 1-4 arguments, with direction followed by unit
+- $value (string [relative|absolute|fixed|sticky])
