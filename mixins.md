@@ -54,8 +54,8 @@ A basic shorthand mixin to set css positioning.
 
 #### Arguments
 
-##### $value 
-String - containing valid css position value 
+1. $value 
+  - String - containing valid css position value 
 
 eg: relative
 
