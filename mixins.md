@@ -9,11 +9,13 @@ Empty-coop contains some basic mixins to make common style rules easier to write
 
 ### Set width/height of an element
 
+Accepts a space-seperated list with 1-2 arguments. 
+Accepts all unit types (%,px,em,rem etc...). Units can be mixed.
+
 `@include setsize($args);`
 
-Accepts a space-seperated list with 1-2 arguments. 
-
-- If 1 argument is supplied, width and height will be set to this value. 
+- If 1 argument is supplied, width and height will be set to this value.
+  `@include setsize(10px);`
 - If 2 arguments are supplied, width uses the first value, and height uses the second.
-- Accepts all unit types (%,px,em,rem etc...)
+  `@include setsize(100% 10em);`
 
