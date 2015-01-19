@@ -22,3 +22,11 @@ Accepts all unit types (%,px,em,rem etc...). Units can be mixed.
 
   `@include setsize(100% 10em);`
 
+### Evenly distribute items
+
+Sets an item to be a percentage. Accepts a number from 1 upwards.
+
+`@include dist($item-number);` 
+
+
+
