@@ -56,3 +56,17 @@ A basic shorthand mixin to set css positioning.
 
 - $value (string [relative|absolute|fixed|sticky])
 - $coordinates (space-seperated list, with direction followed by unit. Percentage units must be quoted [r10px 't20%'])
+
+#### Demo
+````
+// Input
+p{
+  @include pos(absolute,t20px,'r50%');
+}
+// Output
+p{
+  position: absolute;
+  top: 20px;
+  right: 50%;
+}
+````
