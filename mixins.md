@@ -30,12 +30,22 @@ Sets an item to be a percentage. Accepts a number from 1 upwards.
 
 ### CSS triangles
 
-Make pure CSS triangles. Useful for tooltips etc...
+Make pure CSS triangles. Useful for tooltips etc. Designed to be used with a preudo element (eg: before/after).
 
 `@include triangle($direction,$color[optional], $size[optional] );`
 
 - $direction: a list of 1-2 arguments eg: top / top right
 - $color: 1 argument, any format eg: color(black) / #ccc
 - $size: 1 argument, any unit eg: 10px
+
+#### Demo
+
+```
+p:after{
+  @include triangle(top left,color(default),20px);
+}
+```
+
+
 
 
