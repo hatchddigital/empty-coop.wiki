@@ -15,7 +15,10 @@ Accepts all unit types (%,px,em,rem etc...). Units can be mixed.
 `@include setsize($args);`
 
 - If 1 argument is supplied, width and height will be set to this value.
+  
   `@include setsize(10px);`
+
 - If 2 arguments are supplied, width uses the first value, and height uses the second.
+
   `@include setsize(100% 10em);`
 
