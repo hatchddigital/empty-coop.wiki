@@ -15,6 +15,10 @@ This ensures consistency and easy maintinance.
 ## An example
 
     .post{
+        /* Mixins / placeholder selectors */
+        @include setsize(400px);
+        @extend %clearfix;
+
         /* Positioning */
         position:relative;
         top:0;

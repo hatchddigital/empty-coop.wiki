@@ -1,6 +1,8 @@
 # Empty coop wiki
 
-This is the wiki for our Empty Coop framework. This is specifically technical. In-house style rules are set for our team, seperate to empty-coop.
+**Empty Coop** is a set of super-basic starter styles for base elements like `p` and `blockquote`. 
+
+It also has a set of helpful mixins to make writing common sets of styles easier. 
 
 ## Contents
 
