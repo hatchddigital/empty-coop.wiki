@@ -54,12 +54,8 @@ A basic shorthand mixin to set css positioning.
 
 #### Arguments
 
-1. $value 
-  - *String:* containing valid css position value 
-  - eg: relative
-2. $coordinates 
-  - *Space-seperated list:* direction followed by unit. Percentage units must be quoted 
-  - eg: r10px 't20%'
+1. $value: String containing valid css position value 
+2. $coordinates: Space-seperated list. Direction followed by unit. Percentage units must be quoted 
 
 #### Demo
 ````
