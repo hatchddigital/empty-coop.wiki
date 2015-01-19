@@ -46,6 +46,10 @@ p:after{
 }
 ```
 
+### Positioning
 
+A basic shorthand mixin to set css positioning.
+
+`@include pos();`
 
 
