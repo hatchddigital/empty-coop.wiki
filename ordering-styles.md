@@ -3,14 +3,15 @@ This ensures consistency and easy maintinance.
 
 ## Order is:
 
-1. Positioning
-2. Box sizing / display
-3. Box model
-4. Colour
-5. Text style
-6. Misc
-7. Transforms
-8. Transitions / animation
+1. SASS mixins / placeholder selectors
+2. Positioning
+3. Box sizing / display
+4. Box model
+5. Colour
+6. Text style
+7. Misc
+8. Transforms
+9. Transitions / animation
 
 ## An example
 
