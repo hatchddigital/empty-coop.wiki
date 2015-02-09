@@ -63,7 +63,7 @@ A basic shorthand mixin to set css positioning.
 ````
 // Input
 p{
-  @include pos(absolute,t20px,'r50%');
+  @include pos(absolute,t20px 'r50%');
 }
 // Output
 p{
