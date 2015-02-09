@@ -59,7 +59,7 @@ A basic shorthand mixin to set css positioning.
 1. $value: String containing valid css position value 
 2. $coordinates: Space-seperated list. 
   - For top/right/bottom/left values: Direction followed by unit. Percentage units must be quoted.
-  - For z-index value, a number from 0 upwards.
+  - For z-index value, a number from `0` upwards, or unquoted string `auto`
 
 #### Demo
 ````
@@ -72,5 +72,6 @@ p{
   position: absolute;
   top: 20px;
   right: 50%;
+  z-index: 1;
 }
 ````
