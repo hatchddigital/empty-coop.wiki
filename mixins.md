@@ -57,13 +57,15 @@ A basic shorthand mixin to set css positioning.
 #### Arguments
 
 1. $value: String containing valid css position value 
-2. $coordinates: Space-seperated list. Direction followed by unit. Percentage units must be quoted 
+2. $coordinates: Space-seperated list. 
+  - For top/right/bottom/left values: Direction followed by unit. Percentage units must be quoted.
+  - For z-index value, a number from 0 upwards.
 
 #### Demo
 ````
 // Input
 p{
-  @include pos(absolute,t20px 'r50%');
+  @include pos(absolute,t20px 'r50%' 1);
 }
 // Output
 p{
