@@ -1,3 +1,13 @@
+We have a mixin to handle media queries. It accepts values from a map, or one-off values that can be keyed straight in as an argument.
+
+We should write media queries mobile-first (ie: min-width queries, that are called smallest to largest). Optionally, media queries can fallback for browsers that don't support them. In this case, the media query block will be removed and the styles will be set on the page. If multiple media queries are set this way, the css cascade will sort out which one takes precedence.
+
+## Using the map
+
+The map is called `$breakpoints`. It can be found in `sass/config/settings.scss`
+
+
+
 ```
 $breakpoints:(
     enhanced:(
