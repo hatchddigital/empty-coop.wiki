@@ -10,7 +10,9 @@ We have opted for a simple, declarative approach. Choose a memorable, device-agn
 
 Multiple values can be added to a single query, as can media types and whether or not it should be used in the fallback for non-media query browsers.
 
-### An example of a simple query
+### Some simple query examples
+
+#### SASS
 
 ```
 $breakpoints:(
@@ -20,6 +22,25 @@ $breakpoints:(
         nomq: true
     )
 );
+
+p{
+ // Quailegg
+ @include breakpoint(quailegg){
+   color: red;  
+ }
+}
+```
+
+#### Rendered CSS
+
+```
+/* Quailegg */
+@media screen and(min-width: 400px){
+  p{
+    color: red
+  }
+}
+
 ```
 
 $mqsupport: true;
