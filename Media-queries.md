@@ -16,17 +16,23 @@ Multiple values can be added to a single query, as can media types and whether o
 
 ```
 $breakpoints:(
-    quailagg:(
+    small:(
         min-width: 400px,
         media: screen,
         nomq: true
+    ),
+    medium:(
+        min-width: 700px,
     )
 );
 
 p{
- // Quailegg
- @include breakpoint(quailegg){
+ // small
+ @include breakpoint(small){
    color: red;  
+ }
+ @include breakpoint(medium){
+   color: blue;  
  }
 }
 ```
@@ -34,10 +40,15 @@ p{
 #### Rendered CSS
 
 ```
-/* Quailegg */
+/* Small */
 @media screen and(min-width: 400px){
   p{
     color: red
+  }
+}
+@media (min-width: 700px){
+  p{
+    color: blue;
   }
 }
 
