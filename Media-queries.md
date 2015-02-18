@@ -4,26 +4,23 @@ We should write media queries mobile-first (ie: min-width queries, that are call
 
 ## Using the map
 
-The map is called `$breakpoints`. It can be found in `sass/config/settings.scss`
+The map is called `$breakpoints`. It can be found in `sass/config/settings.scss`.
 
+We have opted for a simple, declarative approach. Choose a memorable, device-agnostic name for your query. 
 
+Multiple values can be added to a single query, as can media types and whether or not it should be used in the fallback for non-media query browsers.
+
+### An example of a simple query
 
 ```
 $breakpoints:(
-    enhanced:(
-        min-width: 768px,
-        media: handheld,
+    quailagg:(
+        min-width: 400px,
+        media: screen,
         nomq: true
-    ),
-    retina:(
-        min-device-pixel-ratio: 2,
-        media: screen
-    ),
-    -webkit-retina:(
-        -webkit-min-device-pixel-ratio: 2,
-        media: screen
     )
 );
+```
 
 $mqsupport: true;
 
