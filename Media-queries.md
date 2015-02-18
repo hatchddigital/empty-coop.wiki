@@ -1,3 +1,4 @@
+```
 $breakpoints:(
     enhanced:(
         min-width: 768px,
@@ -26,3 +27,4 @@ p{
     color: blue;
   }
 }
+```
