@@ -23,6 +23,7 @@ $breakpoints:(
     ),
     medium:(
         min-width: 700px,
+        max-width: 1000px
     )
 );
 
@@ -46,24 +47,10 @@ p{
     color: red
   }
 }
-@media (min-width: 700px){
+@media (min-width: 700px) and(max-width: 1000px){
   p{
     color: blue;
   }
 }
 
-```
-
-$mqsupport: true;
-
-$retina: retina OR -webkit-retina;
-p{
-
-  @include breakpoint( $retina ){
-    color: red;
-  }
-  @include breakpoint((max-width: 600px, min-width: 300px, nomq: true,media: print)){
-    color: blue;
-  }
-}
 ```
