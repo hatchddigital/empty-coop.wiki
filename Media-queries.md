@@ -54,3 +54,17 @@ p{
 }
 
 ```
+
+### Combining queries
+
+You can combine media queries together using `AND` or `OR` keywords
+
+```
+p{
+  @include breakpoint(small AND medium){
+    color: red;
+  }
+}
+
+@media screen and(min-width: 400px) and(min-width: 700px) and(max-width: 1000px){...}
+```
