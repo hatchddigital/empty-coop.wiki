@@ -14,3 +14,4 @@ This is in note form for now, just need to get it all down!
 - Use Sassdoc-style comments on non-rendered code (functions, mixins and placeholders).
 - Use c-style comments on code that will render (regular css code). These should follow the doc-block style.
 - For bunches of variables that belong together, consider using a map to namespace them properly.
+- Don't over-declare ( `.hey{...}` not
